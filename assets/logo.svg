@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="t">
+  <title id="t">Flowstone</title>
+  <rect width="128" height="128" rx="28" fill="#101B30"/>
+  <path d="M17.0 106.0Q17.0 96.0 26.0 96.0H102.0Q111.0 96.0 111.0 106.0z" fill="#A8652B"/><path d="M23.0 94.0Q23.0 84.0 32.0 84.0H96.0Q105.0 84.0 105.0 94.0z" fill="#C27C36"/><path d="M29.0 82.0Q29.0 72.0 38.0 72.0H90.0Q99.0 72.0 99.0 82.0z" fill="#D9954A"/><path d="M36.0 70.0Q36.0 60.0 45.0 60.0H83.0Q92.0 60.0 92.0 70.0z" fill="#EBB46E"/><path d="M44.0 58.0Q44.0 48.0 53.0 48.0H75.0Q84.0 48.0 84.0 58.0z" fill="#F7E3BC"/><rect x="35.8" y="99.2" width="4.4" height="4.4" rx="0.8" fill="#FFF6E0" fill-opacity=".85"/><rect x="78.8" y="87.2" width="4.4" height="4.4" rx="0.8" fill="#FFF6E0" fill-opacity=".85"/><rect x="51.8" y="75.2" width="4.4" height="4.4" rx="0.8" fill="#FFF6E0" fill-opacity=".85"/><path d="M64 21.0c4.0 6.0 6.0 9.0 6.0 12.0a6.0 6.0 0 0 1-12.0 0c0-3.0 2.0-6.0 6.0-12.0z" fill="#8EC5E8"/>
+  <path d="M22 113h84" stroke="#3C6C94" stroke-width="3" stroke-linecap="round"/>
+</svg>

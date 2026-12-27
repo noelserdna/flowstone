@@ -1,0 +1,17 @@
+[package]
+name = "flowstone"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.92"
+license = "Apache-2.0"
+repository = "https://github.com/noelserdna/flowstone"
+readme = "README.md"
+description = "An embedded, ordered key-value store that writes little and stays out of the way of its owner's own journal: batched durability, compression, paced background writes."
+keywords = ["key-value", "storage", "lsm", "embedded", "database"]
+categories = ["database-implementations"]
+
+[dependencies]
+# Pinned: its output does not have to be stable for old data to be read, but upgrades should be a decision.
+zstd = { version = "=0.14.5", default-features = false }
+
+[workspace]
